@@ -1,0 +1,14 @@
+FOTOS DO SITE (já recortadas e otimizadas — total ~340 KB):
+
+  hero-culto.jpg     Pastor Ricardo no púlpito (fundo do hero)
+  palco.jpg          congregação orando (Localização)
+  congregacao.jpg    silhuetas + telão com a logo (Sobre, ao lado de Valores)
+  louvor.jpg         pastor + levita (faixa dos Cultos)
+  culto-palavra.jpg  "O Poder da Promessa" (primeiro card do hero)
+  pastor.webp        pastores recortados com transparência (WebP)
+  generosidade.jpg   foto AMARELA com QR (Contribuição)
+
+Para trocar uma foto: substitua o arquivo pelo original maior e recorte
+para a mesma proporção (hero/palavra/louvor 16:9, palco 4:3, pastores
+manter a transparência). Para não pesar, reduza para no máximo 1200px
+de largura e salve em JPG qualidade ~80 (pastores em WebP q82).
