@@ -137,8 +137,8 @@ const SCHEDULE = [
   {
     day: "Quarta-feira à noite",
     time: "19h30",
-    title: "Culto da Palavra",
-    desc: "Ensino da Bíblia, adoração e oração.",
+    title: "Quarta de Fé",
+    desc: "Curas e Libertações.",
     Icon: BookIcon,
     badge: null,
   },
@@ -163,7 +163,7 @@ const PURPOSES = [
 
 const WEEKLY_SERVICES = [
   { label: "Culto de domingo", day: 0, hour: 18, minute: 0 },
-  { label: "Culto da Palavra", day: 3, hour: 19, minute: 30 },
+  { label: "Quarta de Fé", day: 3, hour: 19, minute: 30 },
   { label: "MOVE Jovens", day: 6, hour: 19, minute: 30 },
 ] as const;
 
