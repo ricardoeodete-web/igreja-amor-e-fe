@@ -16,7 +16,7 @@ const HERO_PHOTO = "/fotos/hero-culto.jpg";
 const HERO_FALLBACK =
   "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/York_Minster_Nave_2%2C_Nth_Yorkshire%2C_UK_-_Diliff.jpg/1920px-York_Minster_Nave_2%2C_Nth_Yorkshire%2C_UK_-_Diliff.jpg";
 const PASTOR_PHOTO = "/fotos/pastor.webp";
-const FIRST_CARD_PHOTO = "/fotos/comunhao.webp";
+const FIRST_CARD_PHOTO = "/fotos/culto-palavra.jpg";
 const GENEROSIDADE_PHOTO = "/fotos/generosidade.jpg";
 const WORSHIP_PHOTO = "/fotos/louvor.jpg";
 function imgFallback(fallback: string) {
@@ -384,6 +384,9 @@ export default function App() {
       <main id="conteudo">
         {/* Hero cinematográfico: foto em tela cheia com zoom lento, título que sobe por linhas */}
         <section className="hero" id="inicio">
+          <div className="comunhao-faixa">
+            <img src="/fotos/comunhao.webp" alt="2027, o ano da Comunhão" width={1000} height={189} fetchPriority="high" />
+          </div>
           <div className="hero-photo-wrap" aria-hidden="true">
             <img className="hero-img" src={HERO_PHOTO} onError={imgFallback(HERO_FALLBACK)} alt="" width={1920} height={1355} fetchPriority="high" />
           </div>
@@ -428,7 +431,8 @@ export default function App() {
                 <small>Quarta 19h30 · MOVE Jovens sábado 19h30</small>
               </div>
               <figure className="hero-stat-photo">
-                <img src={FIRST_CARD_PHOTO} onError={imgFallback(SECOND_FALLBACK)} alt="2027, o ano da Comunhão" width={1000} height={189} loading="lazy" />
+                <img src={FIRST_CARD_PHOTO} onError={imgFallback(SECOND_FALLBACK)} alt="Pastor Ricardo e equipe de louvor adorando durante o culto" width={720} height={405} loading="lazy" />
+                <figcaption>Culto de domingo · 18h</figcaption>
               </figure>
             </div>
           </div>
