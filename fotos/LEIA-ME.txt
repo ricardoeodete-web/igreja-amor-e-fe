@@ -4,7 +4,8 @@ FOTOS DO SITE (já recortadas e otimizadas — total ~340 KB):
   palco.jpg          congregação orando (Localização)
   congregacao.jpg    silhuetas + telão com a logo (Sobre, ao lado de Valores)
   louvor.jpg         pastor + levita (faixa dos Cultos)
-  culto-palavra.jpg  "O Poder da Promessa" (primeiro card do hero)
+  culto-palavra.jpg  "O Poder da Promessa" (reserva)
+  comunhao.webp      faixa branca "2027, o ano da Comunhão" (primeiro card do hero)
   pastor.webp        pastores recortados com transparência (WebP)
   generosidade.jpg   foto AMARELA com QR (Contribuição)
 
