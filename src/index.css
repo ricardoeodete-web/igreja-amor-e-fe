@@ -440,8 +440,7 @@ strong { font-weight: 500; }
 
 /* Pastores e Contribuição (foto amarela + PIX) */
 .pastors-media { grid-column: 2; margin: 0; min-width: 0; }
-/* Recorte transparente: a sombra segue a silhueta do casal, sem caixa atrás */
-.pastors-media img { width: 100%; height: auto; object-fit: contain; filter: drop-shadow(0 22px 28px color-mix(in oklab, var(--color-text-primary) 26%, transparent)); }
+.pastors-media img { width: 100%; height: auto; border-radius: var(--radius-card); }
 .cultos-media { margin: var(--space-2xl) 0 0; min-width: 0; }
 .cultos-media img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--radius-card); }
 .cultos-media figcaption { margin-top: var(--space-sm); font-size: var(--text-sm); color: var(--color-text-secondary); }

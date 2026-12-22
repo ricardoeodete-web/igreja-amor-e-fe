@@ -15,7 +15,7 @@ import { useLatestSermons } from "./lib/sermons";
 const HERO_PHOTO = "/fotos/hero-culto.jpg";
 const HERO_FALLBACK =
   "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/York_Minster_Nave_2%2C_Nth_Yorkshire%2C_UK_-_Diliff.jpg/1920px-York_Minster_Nave_2%2C_Nth_Yorkshire%2C_UK_-_Diliff.jpg";
-const PASTOR_PHOTO = "/fotos/pastor.webp";
+const PASTOR_PHOTO = "/fotos/pastor.jpg";
 const FIRST_CARD_PHOTO = "/fotos/culto-palavra.jpg";
 const GENEROSIDADE_PHOTO = "/fotos/generosidade.jpg";
 const WORSHIP_PHOTO = "/fotos/louvor.jpg";
