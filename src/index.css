@@ -221,9 +221,10 @@ strong { font-weight: 500; }
   .hero-stats { margin-top: var(--space-xl); }
 }
 @media (max-width: 64rem) {
-  .hero { flex-direction: column; align-items: stretch; min-height: auto; }
+  .hero { flex-direction: column; align-items: stretch; min-height: auto; padding-bottom: var(--space-lg); }
   .hero-inner { order: 1; }
-  .hero-photo-wrap { position: relative; order: 2; width: 100%; height: 340px; margin-top: var(--space-2xl); }
+  /* No celular a foto fica logo abaixo dos cards, sem vão solto */
+  .hero-photo-wrap { position: relative; order: 2; width: 100%; height: 340px; margin-top: 0; }
   .hero-date { display: none; }
 }
 @media (max-width: 40rem) {

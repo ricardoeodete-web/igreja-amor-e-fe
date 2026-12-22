@@ -16,7 +16,7 @@ const HERO_PHOTO = "/fotos/hero-culto.jpg";
 const HERO_FALLBACK =
   "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/York_Minster_Nave_2%2C_Nth_Yorkshire%2C_UK_-_Diliff.jpg/1920px-York_Minster_Nave_2%2C_Nth_Yorkshire%2C_UK_-_Diliff.jpg";
 const PASTOR_PHOTO = "/fotos/pastor.webp";
-const FIRST_CARD_PHOTO = "/fotos/culto-palavra.jpg";
+const FIRST_CARD_PHOTO = "/fotos/comunhao.webp";
 const GENEROSIDADE_PHOTO = "/fotos/generosidade.jpg";
 const WORSHIP_PHOTO = "/fotos/louvor.jpg";
 function imgFallback(fallback: string) {
@@ -428,8 +428,7 @@ export default function App() {
                 <small>Quarta 19h30 · MOVE Jovens sábado 19h30</small>
               </div>
               <figure className="hero-stat-photo">
-                <img src={FIRST_CARD_PHOTO} onError={imgFallback(SECOND_FALLBACK)} alt="Pastor Ricardo pregando durante o culto" width={1280} height={854} loading="lazy" />
-                <figcaption>Culto de domingo · 18h</figcaption>
+                <img src={FIRST_CARD_PHOTO} onError={imgFallback(SECOND_FALLBACK)} alt="2027, o ano da Comunhão" width={1000} height={189} loading="lazy" />
               </figure>
             </div>
           </div>
