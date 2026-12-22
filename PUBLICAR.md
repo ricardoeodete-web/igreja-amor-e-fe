@@ -9,6 +9,7 @@ npm run build
 git add -A; git commit -m "descrever a mudanca"; git push origin main
 
 $wt = "C:\Users\User\AppData\Local\Temp\opencode\ghpages-work"
+git fetch origin gh-pages; git branch -f gh-pages origin/gh-pages
 git worktree add $wt gh-pages
 Copy-Item dist\* $wt -Recurse -Force
 Copy-Item dist\.nojekyll $wt -Force
@@ -17,6 +18,7 @@ git -C $wt push origin gh-pages
 git worktree remove --force $wt
 ```
 
-Endereço atual: https://ricardoeodete-web.github.io/igreja-amor-e-fe/
-Domínio: www.igrejaamorefe.com.br (registrar em Settings > Pages do repo;
-se aparecer "already taken", verificar pela conta que detém o domínio).
+Endereço principal: https://www.igrejaamorefe.com.br/ (HTTPS obrigatório;
+igrejaamorefe.com.br sem www redireciona para ele).
+Domínio verificado na conta ricardoeodete-web (Settings > Pages do perfil) —
+manter o TXT `_github-pages-challenge-ricardoeodete-web` no DNS do Registro.br.
