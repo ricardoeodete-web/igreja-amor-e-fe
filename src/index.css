@@ -105,8 +105,8 @@ strong { font-weight: 500; }
 .logo-img-dark { display: block; }
 .site-header:not(.is-scrolled) .logo-img-light { display: block; }
 .site-header:not(.is-scrolled) .logo-img-dark { display: none; }
-.footer .logo-img-light, .brand-plate .logo-img-light { display: block; }
-.footer .logo-img-dark, .brand-plate .logo-img-dark { display: none; }
+.footer .logo-img-light { display: block; }
+.footer .logo-img-dark { display: none; }
 .site-nav {
   display: none; gap: var(--space-3xs); align-items: center;
   background: color-mix(in oklab, var(--color-on-inverted) 14%, transparent); border: var(--rule-hair) solid color-mix(in oklab, var(--color-on-inverted) 22%, transparent);
@@ -214,15 +214,6 @@ strong { font-weight: 500; }
   background: var(--color-background-inverted); color: var(--color-on-inverted);
   font-size: var(--text-xs); font-weight: 600; padding: var(--space-2xs) var(--space-sm); border-radius: var(--radius-pill);
 }
-.brand-plate {
-  position: absolute; right: 12%; bottom: 20%; z-index: 2;
-  display: flex; align-items: center; gap: var(--space-sm);
-  background: var(--color-background-inverted); color: var(--color-on-inverted);
-  padding: var(--space-sm) var(--space-lg); border-radius: var(--radius-inner);
-  --logo-circle: var(--logo-neg-circle); --logo-shape: var(--logo-neg-shape);
-}
-.brand-plate .logo-mark { width: var(--space-2xl); height: var(--space-2xl); }
-.brand-plate-word { font-size: var(--text-md); letter-spacing: 0.08em; text-transform: uppercase; white-space: nowrap; }
 @media (max-height: 850px) {
   .hero { min-height: auto; padding-top: calc(var(--header-h) + var(--space-lg)); padding-bottom: var(--space-lg); }
   .hero-title { font-size: clamp(2.4rem, 4.6vw, 3.9rem); }
@@ -233,7 +224,6 @@ strong { font-weight: 500; }
   .hero { flex-direction: column; align-items: stretch; min-height: auto; }
   .hero-inner { order: 1; }
   .hero-photo-wrap { position: relative; order: 2; width: 100%; height: 340px; margin-top: var(--space-2xl); }
-  .brand-plate { position: static; order: 3; align-self: flex-start; margin: var(--space-md) var(--gutter) 0; }
   .hero-date { display: none; }
 }
 @media (max-width: 40rem) {

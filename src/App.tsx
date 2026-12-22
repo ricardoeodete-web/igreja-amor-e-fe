@@ -433,10 +433,6 @@ export default function App() {
               </figure>
             </div>
           </div>
-          <div className="brand-plate" aria-hidden="true">
-            <LogoMark />
-            <span className="brand-plate-word">Igreja <strong>Amor e Fé</strong></span>
-          </div>
         </section>
 
         <MarqueeStrip />
