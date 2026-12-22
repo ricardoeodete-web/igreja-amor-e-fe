@@ -1,23 +1,21 @@
-/* Logo oficial (vetorial): círculo + "A" + cruz.
-   As cores vêm de currentColor nos traços via CSS (.logo-* no index.css):
-   círculo = --logo-circle, símbolo = --logo-shape (custom properties locais). */
+/* Logo oficial (PNG original, WebP claro/escuro em /fotos):
+   a versão é trocada por contexto no CSS (.logo-img-light/.logo-img-dark):
+   clara sobre fundos escuros (hero aberto, rodapé, brand plate),
+   escura sobre fundos claros (cabeçalho após rolar, cards). */
 export function LogoMark({ className = "" }: { className?: string }) {
   return (
-    <svg className={`logo-mark ${className}`} viewBox="0 0 64 64" aria-hidden="true" focusable="false">
-      <circle className="logo-circle" cx="32" cy="32" r="30" />
-      <path className="logo-shape" d="M32 16.5 49.5 43.5H40.2L32 31.8l-8.2 11.7h-9.3Z" />
-      <path className="logo-cross" d="M32 6.8v8.7M26.6 10.6h10.8" fill="none" strokeWidth="2.4" strokeLinecap="round" />
-    </svg>
+    <span className={`logo-mark ${className}`} aria-hidden="true">
+      <img className="logo-img logo-img-light" src="/fotos/marca-clara.webp" alt="" width={160} height={160} />
+      <img className="logo-img logo-img-dark" src="/fotos/marca-escura.webp" alt="" width={160} height={160} />
+    </span>
   );
 }
 
 export function LogoWordmark() {
   return (
     <span className="logo-wordmark">
-      <LogoMark />
-      <span className="logo-word">
-        <span className="logo-name-light">Igreja</span> <strong>Amor e Fé</strong>
-      </span>
+      <img className="logo-img logo-img-light" src="/fotos/logo-clara.webp" alt="Igreja Amor e Fé" width={967} height={160} />
+      <img className="logo-img logo-img-dark" src="/fotos/logo-escura.webp" alt="" aria-hidden="true" width={967} height={160} />
     </span>
   );
 }
