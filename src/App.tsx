@@ -576,7 +576,20 @@ export default function App() {
               {sermons.map((sermon) => (
                 <article className={`message-card${sermon.live ? " is-live" : ""}`} key={sermon.id}>
                   <div className="message-thumb">
-                    <img src={sermon.thumb} alt={`${sermon.title}${sermon.speaker ? `, ${sermon.speaker}` : ""}`} loading="lazy" width={480} height={360} />
+                    <img
+                      src={sermon.thumb}
+                      onError={(e) => {
+                        const img = e.currentTarget;
+                        if (img.dataset.fb) return;
+                        img.dataset.fb = "1";
+                        img.src = `https://i.ytimg.com/vi/${sermon.id}/mqdefault.jpg`;
+                      }}
+                      alt={`${sermon.title}${sermon.speaker ? `, ${sermon.speaker}` : ""}`}
+                      loading="lazy"
+                      decoding="async"
+                      width={320}
+                      height={180}
+                    />
                     <a
                       className="play-btn"
                       href={sermon.url}

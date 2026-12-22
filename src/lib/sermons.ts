@@ -75,7 +75,8 @@ function toSermon(raw: { id: string; title: string; published: string }): Sermon
         ? `Mensagem completa com ${speaker}. Assista no canal oficial.`
         : "Assista à mensagem completa no canal oficial.",
     url: `https://www.youtube.com/watch?v=${raw.id}`,
-    thumb: `https://i.ytimg.com/vi/${raw.id}/hqdefault.jpg`,
+    // miniatura leve (320x180 WebP, ~5 KB) em vez da hqdefault (~40 KB)
+    thumb: `https://i.ytimg.com/vi_webp/${raw.id}/mqdefault.webp`,
     live,
   };
 }
