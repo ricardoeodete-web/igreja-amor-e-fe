@@ -10,26 +10,14 @@ import { useLatestSermons } from "./lib/sermons";
    panel with hours and address at the base. Frame: Astryx side-gallery
    template adapted to the Ledge posture (copy resting at the base). */
 
-/* Fotos reais em public/fotos/ (enviadas pelo celular): salve os arquivos
-   com estes nomes e eles aparecem sozinhos; até lá vale a reserva. */
+/* Fotos reais em public/fotos/ */
 const HERO_PHOTO = "/fotos/hero-culto.jpg";
-const HERO_FALLBACK =
-  "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/York_Minster_Nave_2%2C_Nth_Yorkshire%2C_UK_-_Diliff.jpg/1920px-York_Minster_Nave_2%2C_Nth_Yorkshire%2C_UK_-_Diliff.jpg";
 const PASTOR_PHOTO = "/fotos/pastor.jpg";
 const FIRST_CARD_PHOTO = "/fotos/culto-palavra.jpg";
 const GENEROSIDADE_PHOTO = "/fotos/generosidade.jpg";
 const WORSHIP_PHOTO = "/fotos/louvor.jpg";
-function imgFallback(fallback: string) {
-  return (e: React.SyntheticEvent<HTMLImageElement>) => {
-    if (!e.currentTarget.src.endsWith(fallback.slice(-30))) e.currentTarget.src = fallback;
-  };
-}
 const SECOND_PHOTO = "/fotos/palco.jpg";
-const SECOND_FALLBACK =
-  "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/D%C3%BClmen%2C_Heilig-Kreuz-Kirche%2C_Innenansicht_--_2019_--_3022-6.jpg/1280px-D%C3%BClmen%2C_Heilig-Kreuz-Kirche%2C_Innenansicht_--_2019_--_3022-6.jpg";
 const COMMUNITY_PHOTO = "/fotos/congregacao.jpg";
-const COMMUNITY_FALLBACK =
-  "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/%D7%99%D7%93%D7%99%D7%99%D7%9D_%D7%A9%D7%9C_%D7%99%D7%9C%D7%93%D7%99%D7%9D_%D7%A2%D7%9C_%D7%99%D7%93_%D7%A9%D7%9C_%D7%A1%D7%91%D7%AA%D7%90.jpg/1280px-%D7%99%D7%93%D7%99%D7%99%D7%9D_%D7%A9%D7%9C_%D7%99%D7%9C%D7%93%D7%99%D7%9D_%D7%A2%D7%9C_%D7%99%D7%93_%D7%A9%D7%9C_%D7%A1%D7%91%D7%AA%D7%90.jpg";
 
 const NAV_LINKS = [
   { label: "Início", href: "#inicio" },
@@ -388,7 +376,7 @@ export default function App() {
             <img src="/fotos/comunhao.webp" alt="2027, o ano da Comunhão" width={1000} height={189} fetchPriority="high" />
           </div>
           <div className="hero-photo-wrap" aria-hidden="true">
-            <img className="hero-img" src={HERO_PHOTO} onError={imgFallback(HERO_FALLBACK)} alt="" width={1920} height={1355} fetchPriority="high" />
+            <img className="hero-img" src={HERO_PHOTO} alt="" width={1920} height={1355} fetchPriority="high" />
           </div>
           <div className="wrap hero-inner">
             <div className="hero-date" aria-hidden="true">
@@ -431,7 +419,7 @@ export default function App() {
                 <small>Quarta de Fé · 19h30<br />MOVE Jovens · sábado 19h30</small>
               </div>
               <figure className="hero-stat-photo">
-                <img src={FIRST_CARD_PHOTO} onError={imgFallback(SECOND_FALLBACK)} alt="Equipe recebendo o povo na entrada da igreja" width={720} height={540} loading="lazy" />
+                <img src={FIRST_CARD_PHOTO} alt="Equipe recebendo o povo na entrada da igreja" width={720} height={540} loading="lazy" />
                 <figcaption>Culto de domingo · 18h</figcaption>
               </figure>
             </div>
@@ -469,7 +457,7 @@ export default function App() {
             <figure className="sobre-media reveal">
               <img
                 src={COMMUNITY_PHOTO}
-                onError={imgFallback(COMMUNITY_FALLBACK)}
+               
                 alt="Congregação reunida adorando durante o culto"
                 width={1280}
                 height={1200}
@@ -510,7 +498,7 @@ export default function App() {
             <figure className="cultos-media reveal">
               <img
                 src={WORSHIP_PHOTO}
-                onError={imgFallback(SECOND_FALLBACK)}
+               
                 alt="Pastor Ricardo e equipe de louvor adorando durante o culto"
                 width={1400}
                 height={788}
@@ -541,7 +529,7 @@ export default function App() {
             <figure className="pastors-media reveal">
               <img
                 src={PASTOR_PHOTO}
-                onError={imgFallback(COMMUNITY_FALLBACK)}
+               
                 alt="Pastor Ricardo Oliveira e Pastora Odete Oliveira com microfones"
                 width={1280}
                 height={854}
@@ -647,7 +635,7 @@ export default function App() {
             <figure className="contribuicao-media reveal">
               <img
                 src={GENEROSIDADE_PHOTO}
-                onError={imgFallback(SECOND_FALLBACK)}
+               
                 alt="Banner amarelo de generosidade da Igreja Amor e Fé, com o QR Code para contribuir"
                 width={900}
                 height={1125}
@@ -710,7 +698,7 @@ export default function App() {
               <img
                 className="location-photo photo-warm"
                 src={SECOND_PHOTO}
-                onError={imgFallback(SECOND_FALLBACK)}
+               
                 alt="Congregação reunida durante o culto na Igreja Amor e Fé"
                 width={1280}
                 height={854}
@@ -757,21 +745,6 @@ export default function App() {
               <p>{config.endereco}<br />WhatsApp {config.whatsappDisplay}</p>
             </div>
           </div>
-          <p className="footer-credits">
-            Fotografias da Igreja Amor e Fé. Reservas temporárias:{" "}
-            <a href="https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Heilig-Kreuz-Kirche,_Innenansicht_--_2019_--_3022-6.jpg" target="_blank" rel="noopener noreferrer">
-              Dietmar Rabich
-            </a>{" "}
-            (CC BY-SA 4.0) e{" "}
-            <a href="https://commons.wikimedia.org/wiki/File:York_Minster_Nave_2,_Nth_Yorkshire,_UK_-_Diliff.jpg" target="_blank" rel="noopener noreferrer">
-              Diliff
-            </a>{" "}
-            (CC BY-SA 3.0) e{" "}
-            <a href="https://commons.wikimedia.org/wiki/File:%D7%99%D7%93%D7%99%D7%99%D7%9D_%D7%A9%D7%9C_%D7%99%D7%9C%D7%93%D7%99%D7%9D_%D7%A2%D7%9C_%D7%99%D7%93_%D7%A9%D7%9C_%D7%A1%D7%91%D7%AA%D7%90.jpg" target="_blank" rel="noopener noreferrer">
-              Hlmb
-            </a>{" "}
-            (CC BY-SA 4.0), Wikimedia Commons.
-          </p>
           <div className="footer-bottom">
             <p>© {year} Igreja Amor e Fé. Todos os direitos reservados.</p>
             <p>Pastor Ricardo Oliveira e Pastora Odete Oliveira</p>
