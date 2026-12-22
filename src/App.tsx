@@ -431,7 +431,7 @@ export default function App() {
                 <small>Quarta 19h30 · MOVE Jovens sábado 19h30</small>
               </div>
               <figure className="hero-stat-photo">
-                <img src={FIRST_CARD_PHOTO} onError={imgFallback(SECOND_FALLBACK)} alt="Pastor Ricardo e equipe de louvor adorando durante o culto" width={720} height={405} loading="lazy" />
+                <img src={FIRST_CARD_PHOTO} onError={imgFallback(SECOND_FALLBACK)} alt="Equipe recebendo o povo na entrada da igreja" width={720} height={540} loading="lazy" />
                 <figcaption>Culto de domingo · 18h</figcaption>
               </figure>
             </div>
