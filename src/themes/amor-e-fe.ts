@@ -10,12 +10,12 @@ export const amorEFeTheme = defineTheme({
   color: { accent: "#C56D4B", neutralStyle: "warm", contrast: "standard" },
   typography: {
     scale: { base: 17, ratio: 1.2 },
-    body: { family: "Instrument Sans", fallbacks: "ui-sans-serif, system-ui, sans-serif" },
+    body: { family: "Manrope", fallbacks: "ui-sans-serif, system-ui, sans-serif" },
     heading: {
-      family: "Inter Tight",
-      fallbacks: "Helvetica Neue, Arial, ui-sans-serif, sans-serif",
+      family: "Manrope",
+      fallbacks: "ui-sans-serif, system-ui, sans-serif",
       weight: "semibold",
-      weights: { 1: "semibold", 2: "semibold", 3: "semibold" },
+      weights: { 1: "bold", 2: "semibold", 3: "semibold" },
     },
   },
   radius: { base: 4, multiplier: 2 },
