@@ -506,9 +506,10 @@ export default function App() {
               />
               <figcaption>Adoração em Espírito e em verdade.</figcaption>
             </figure>
-            <p className="schedule-note reveal">
-              Espaço para as crianças nos cultos de domingo. Chegue alguns minutos antes.
-            </p>
+            <figure className="kids-note reveal">
+              <img src="/fotos/criancas.jpg" alt="Crianças na Igreja Amor e Fé" width={1000} height={563} loading="lazy" decoding="async" />
+              <figcaption className="schedule-note">Espaço para as crianças nos cultos de domingo e quarta. Chegue alguns minutos antes.</figcaption>
+            </figure>
           </div>
         </section>
 
