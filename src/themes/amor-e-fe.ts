@@ -2,15 +2,12 @@ import { defineTheme } from "@astryxdesign/core/theme";
 import { neutralTheme } from "@astryxdesign/theme-neutral";
 
 /* Tema da Igreja Amor e Fé, base neutral do Astryx.
-   Direção pedida pelo cliente, inspirada na Passion City Church (Atlanta):
-   fundo off-white quente com superfícies bege claro, tinta carvão quente,
-   acento ciano; títulos em grotesca bold bem apertada (Inter Tight, no
-   lugar da Helvetica Now) e corpo em grotesca humanista (Instrument Sans,
-   no lugar da Owners). */
+   Direção de cor inspirada na referência LetraCerta (marotti.tech):
+   creme quente + espresso + terracota. Títulos em Inter Tight e corpo em Instrument Sans. */
 export const amorEFeTheme = defineTheme({
   name: "amor-e-fe",
   extends: neutralTheme,
-  color: { accent: "#CB6843", neutralStyle: "warm", contrast: "standard" },
+  color: { accent: "#C56D4B", neutralStyle: "warm", contrast: "standard" },
   typography: {
     scale: { base: 17, ratio: 1.2 },
     body: { family: "Instrument Sans", fallbacks: "ui-sans-serif, system-ui, sans-serif" },
@@ -23,14 +20,14 @@ export const amorEFeTheme = defineTheme({
   },
   radius: { base: 4, multiplier: 2 },
   tokens: {
-    "--color-background-body": ["#FAF3E7", "#171310"],
-    "--color-background-surface": ["#F2E8D8", "#221D18"],
-    "--color-background-card": ["#FFFCF6", "#2A241D"],
-    "--color-background-inverted": ["#241A14", "#FAF3E7"],
-    "--color-text-primary": ["#2B211A", "#2B211A"],
-    "--color-text-secondary": ["#6E5F4E", "#6E5F4E"],
-    "--color-on-accent": ["#FFF9F0", "#FFF9F0"],
-    "--color-border": ["#D0C3B1", "#4A3C2E"],
+    "--color-background-body": ["#F8EBDD", "#1F1512"],
+    "--color-background-surface": ["#EDE3D8", "#2B1D18"],
+    "--color-background-card": ["#FFF9F2", "#3A2A23"],
+    "--color-background-inverted": ["#1F1512", "#F8EBDD"],
+    "--color-text-primary": ["#2B1D18", "#2B1D18"],
+    "--color-text-secondary": ["#7A6254", "#A8907F"],
+    "--color-on-accent": ["#FFF1E6", "#FFF1E6"],
+    "--color-border": ["#D9CABC", "#4E3A31"],
     "--focus-outline-color": "var(--color-accent)",
     "--size-element-sm": "44px",
     "--size-element-md": "48px",
